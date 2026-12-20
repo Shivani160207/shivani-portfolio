@@ -1,0 +1,863 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shivani Ballani — B.Tech Artificial Intelligence and Data Science student building projects in AI, software and data.">
+  <title>Shivani Ballani | AI &amp; Data Science Portfolio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#b49aff',
+        'on-primary': '#171221',
+        'primary-container': '#261d40',
+        'on-primary-container': '#e9e2ff',
+        'secondary': '#e3a2dc',
+        'on-secondary': '#1d111e',
+        'tertiary': '#91d8e9',
+        'on-tertiary': '#0d1f26',
+        'success': '#8ee0b0',
+        'on-success': '#0b2416',
+        'surface': '#080a12',
+        'surface-container-low': '#111522',
+        'surface-container': '#151a2a',
+        'surface-container-high': '#1d2338',
+        'on-surface': '#f4f2fb',
+        'on-surface-variant': '#b4b1c7',
+        'outline': '#8e8ba1',
+        'outline-variant': '#262b3d',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '88px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"DM Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '76px', letterSpacing: '-3px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'headline-lg': ['44px', { lineHeight: '50px', letterSpacing: '-1.8px', fontWeight: '800' }],
+        'headline-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-1px', fontWeight: '800' }],
+        'headline-md': ['34px', { lineHeight: '40px', letterSpacing: '-1px', fontWeight: '700' }],
+        'headline-md-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-md': ['12px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'card-hover': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html { scroll-padding-top: 88px; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-40 bg-surface/95 border-b border-outline-variant">
+      <div class="max-w-6xl mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+        <a href="#home" class="inline-flex items-center gap-gutter-sm font-headline text-title-md text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tertiary rounded-sm">
+          <span class="w-9 h-9 rounded bg-gradient-to-br from-primary to-secondary text-on-primary font-headline text-label-lg grid place-items-center">SB</span>
+          <span data-design-text-token="title-md">Shivani Ballani</span>
+        </a>
+
+        <button id="menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container-low text-on-surface border border-outline-variant transition-colors duration-state-change ease-state-change hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tertiary">
+          <span id="menu-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+
+        <nav id="primary-nav" aria-label="Primary" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#about" class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">About</a>
+          <a href="#skills" class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Skills</a>
+          <a href="#projects" class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Projects</a>
+          <a href="#experience" class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Journey</a>
+          <a href="#achievements" class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Achievements</a>
+          <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-lg transition-colors duration-state-change hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tertiary">
+            <span data-design-text-token="label-lg">Contact</span>
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_outward</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <nav id="mobile-nav" aria-label="Mobile" hidden class="md:hidden border-t border-outline-variant bg-surface-container-low px-page-margin py-gutter-lg flex flex-col gap-gutter-md">
+        <a href="#about" class="font-body text-body-lg text-on-surface-variant hover:text-on-surface">About</a>
+        <a href="#skills" class="font-body text-body-lg text-on-surface-variant hover:text-on-surface">Skills</a>
+        <a href="#projects" class="font-body text-body-lg text-on-surface-variant hover:text-on-surface">Projects</a>
+        <a href="#experience" class="font-body text-body-lg text-on-surface-variant hover:text-on-surface">Journey</a>
+        <a href="#achievements" class="font-body text-body-lg text-on-surface-variant hover:text-on-surface">Achievements</a>
+        <a href="#contact" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-3 rounded bg-primary text-on-primary font-label text-label-lg">
+          <span>Contact</span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_outward</span>
+        </a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Hero Section -->
+      <section id="home" class="max-w-6xl mx-auto px-page-margin py-12 md:py-20 grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl">
+        <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg order-2 lg:order-1">
+          <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-1.5 rounded-full bg-surface-container-low border border-outline-variant">
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Open to opportunities" class="w-2 h-2 rounded-full bg-success"></span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary uppercase">AI &amp; DATA SCIENCE · SOFTWARE DEVELOPMENT</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+              Shivani Ballani
+            </h1>
+            <p class="font-headline text-headline-md-mobile md:text-headline-md text-on-surface-variant text-balance">
+              Curious mind. <span class="text-tertiary">Practical builder.</span>
+            </p>
+          </div>
+
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+            I&#39;m a third-year B.Tech student in Artificial Intelligence and Data Science at Alliance University. I enjoy building practical projects and learning how AI, data and software can solve real-world problems.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <a href="#projects" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-primary text-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tertiary">
+              <span data-design-text-token="label-lg">Explore my projects</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">south_east</span>
+            </a>
+            <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tertiary">
+              <span data-design-text-token="label-lg">Let&#39;s connect</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+            </a>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-sm border-t border-outline-variant w-full">
+            <span class="inline-flex items-center gap-gutter-xs font-mono text-mono-sm text-on-surface-variant">
+              <span class="material-symbols-outlined text-primary text-body-md" aria-hidden="true">location_on</span>
+              <span>Based in India</span>
+            </span>
+            <span class="inline-flex items-center gap-gutter-xs font-mono text-mono-sm text-on-surface-variant">
+              <span class="material-symbols-outlined text-primary text-body-md" aria-hidden="true">build</span>
+              <span>Learning by building</span>
+            </span>
+            <span class="inline-flex items-center gap-gutter-xs font-mono text-mono-sm text-on-surface-variant">
+              <span class="material-symbols-outlined text-success text-body-md" aria-hidden="true">verified</span>
+              <span>Open to opportunities</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Portrait Column -->
+        <div class="lg:col-span-5 flex justify-center order-1 lg:order-2">
+          <div class="relative w-72 sm:w-80 md:w-96 flex items-center justify-center py-6">
+            <div class="w-72 h-96 rounded-t-full rounded-b-lg p-1.5 bg-gradient-to-b from-primary/50 via-outline-variant to-surface-container-low border border-outline-variant">
+              <img src="assets/developer-avatar.png" alt="Shivani Ballani profile avatar" class="w-full h-full object-cover object-top rounded-t-full rounded-b-md bg-surface-container">
+            </div>
+
+            <span class="absolute top-10 right-0 px-gutter-md py-2 rounded bg-surface-container border border-outline-variant font-mono text-mono-sm text-on-surface shadow-lg">
+              Python
+            </span>
+            <span class="absolute top-1/2 -left-2 px-gutter-md py-2 rounded bg-surface-container border border-outline-variant font-mono text-mono-sm text-tertiary shadow-lg">
+              &lt; build / learn &gt;
+            </span>
+            <span class="absolute bottom-10 left-2 px-gutter-md py-2 rounded bg-surface-container border border-outline-variant font-mono text-mono-sm text-secondary shadow-lg">
+              AI / ML
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 01 / About Me -->
+      <section id="about" class="max-w-6xl mx-auto px-page-margin py-16 border-t border-outline-variant">
+        <div class="flex flex-col gap-gutter-sm mb-10">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary uppercase">01 / ABOUT ME</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+            Technology is best learned <span class="text-outline">by making things.</span>
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <p class="font-headline text-title-lg text-on-surface leading-relaxed text-pretty">
+              I&#39;m an undergraduate Artificial Intelligence and Data Science student who enjoys exploring how software, data and intelligent systems can solve real problems.
+            </p>
+            <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+              My learning journey spans programming, databases, data analytics, machine learning, web development and hardware-integrated projects. I like working through the full process: understanding a problem, designing an approach, building a prototype, testing it and improving the result.
+            </p>
+          </div>
+
+          <aside data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="lg:col-span-5 p-gutter-lg rounded-md bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs pb-gutter-md border-b border-outline-variant">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary uppercase">EDUCATION</span>
+              <strong class="font-title text-title-md text-on-surface">B.Tech · Artificial Intelligence &amp; Data Science</strong>
+              <span class="font-body text-body-md text-on-surface-variant">3rd Year · Alliance University · Expected graduation: 2028</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs pb-gutter-md border-b border-outline-variant">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary uppercase">AREAS OF INTEREST</span>
+              <strong class="font-title text-title-md text-on-surface">AI · Data · Software · Problem Solving</strong>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary uppercase">MY APPROACH</span>
+              <strong class="font-title text-title-md text-on-surface">Learn. Build. Test. Improve.</strong>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- 02 / Technical Toolkit -->
+      <section id="skills" class="max-w-6xl mx-auto px-page-margin py-16 border-t border-outline-variant">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-10">
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary uppercase">02 / TECHNICAL TOOLKIT</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+              What I work <span class="text-primary">with.</span>
+            </h2>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant max-w-sm">
+            A growing toolkit developed through coursework, self-learning and hands-on projects.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-md items-stretch">
+          <article class="p-gutter-lg rounded-md bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-md h-full transition-colors duration-state-change hover:border-primary">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-primary">01</span>
+              <span class="material-symbols-outlined text-on-surface-variant text-title-lg" aria-hidden="true">code</span>
+            </div>
+            <h3 class="font-title text-title-md text-on-surface">Programming &amp; Web</h3>
+            <div class="flex flex-wrap gap-gutter-sm">
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Python</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Java</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">SQL</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">HTML</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">CSS</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">JavaScript</span>
+            </div>
+          </article>
+
+          <article class="p-gutter-lg rounded-md bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-md h-full transition-colors duration-state-change hover:border-primary">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-primary">02</span>
+              <span class="material-symbols-outlined text-on-surface-variant text-title-lg" aria-hidden="true">analytics</span>
+            </div>
+            <h3 class="font-title text-title-md text-on-surface">Data &amp; Analytics</h3>
+            <div class="flex flex-wrap gap-gutter-sm">
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">NumPy</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Pandas</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Power BI</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Data Analysis</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Matplotlib</span>
+            </div>
+          </article>
+
+          <article class="p-gutter-lg rounded-md bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-md h-full transition-colors duration-state-change hover:border-primary">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-primary">03</span>
+              <span class="material-symbols-outlined text-on-surface-variant text-title-lg" aria-hidden="true">neurology</span>
+            </div>
+            <h3 class="font-title text-title-md text-on-surface">AI &amp; Machine Learning</h3>
+            <div class="flex flex-wrap gap-gutter-sm">
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Machine Learning</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">PyTorch</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">ResNet-18</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Qiskit</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Computer Vision</span>
+            </div>
+          </article>
+
+          <article class="p-gutter-lg rounded-md bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-md h-full transition-colors duration-state-change hover:border-primary">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-primary">04</span>
+              <span class="material-symbols-outlined text-on-surface-variant text-title-lg" aria-hidden="true">terminal</span>
+            </div>
+            <h3 class="font-title text-title-md text-on-surface">Frameworks &amp; Tools</h3>
+            <div class="flex flex-wrap gap-gutter-sm">
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Flask</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Streamlit</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Git</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">GitHub</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">VS Code</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Jupyter</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Neo4j</span>
+            </div>
+          </article>
+
+          <article class="p-gutter-lg rounded-md bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-md h-full transition-colors duration-state-change hover:border-primary">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-primary">05</span>
+              <span class="material-symbols-outlined text-on-surface-variant text-title-lg" aria-hidden="true">memory</span>
+            </div>
+            <h3 class="font-title text-title-md text-on-surface">Hardware &amp; IoT</h3>
+            <div class="flex flex-wrap gap-gutter-sm">
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Pico W microcontroller</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">ESP32</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Sensors</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Embedded Prototyping</span>
+            </div>
+          </article>
+
+          <article class="p-gutter-lg rounded-md bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-md h-full transition-colors duration-state-change hover:border-primary">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-primary">06</span>
+              <span class="material-symbols-outlined text-on-surface-variant text-title-lg" aria-hidden="true">hub</span>
+            </div>
+            <h3 class="font-title text-title-md text-on-surface">Core Foundations</h3>
+            <div class="flex flex-wrap gap-gutter-sm">
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">DBMS</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Data Structures</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Algorithms</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Computer Networks</span>
+              <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Theory of Computation</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 03 / Projects -->
+      <section id="projects" class="max-w-6xl mx-auto px-page-margin py-16 border-t border-outline-variant">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-8">
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary uppercase">03 / PROJECTS</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+              Ideas turned into <span class="text-primary">projects.</span>
+            </h2>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant max-w-sm">
+            Selected academic, hackathon and independent builds. Each project reflects a different part of my learning journey.
+          </p>
+        </div>
+
+        <!-- Project Category Filter -->
+        <div class="flex flex-wrap items-center gap-gutter-sm mb-8" role="tablist" aria-label="Filter projects by domain">
+          <button type="button" data-filter="all" class="filter-btn px-gutter-md py-2 rounded-sm bg-primary text-on-primary font-mono text-mono-sm transition-colors duration-state-change">All (7)</button>
+          <button type="button" data-filter="ai" class="filter-btn px-gutter-md py-2 rounded-sm bg-surface-container-low text-on-surface-variant border border-outline-variant font-mono text-mono-sm hover:border-primary transition-colors duration-state-change">AI &amp; Vision</button>
+          <button type="button" data-filter="data" class="filter-btn px-gutter-md py-2 rounded-sm bg-surface-container-low text-on-surface-variant border border-outline-variant font-mono text-mono-sm hover:border-primary transition-colors duration-state-change">Quantum &amp; Graph</button>
+          <button type="button" data-filter="systems" class="filter-btn px-gutter-md py-2 rounded-sm bg-surface-container-low text-on-surface-variant border border-outline-variant font-mono text-mono-sm hover:border-primary transition-colors duration-state-change">IoT &amp; Systems</button>
+        </div>
+
+        <div id="project-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
+          <!-- Featured Project 01 -->
+          <article data-category="ai" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="project-card md:col-span-2 rounded-md bg-surface-container-low border border-outline-variant overflow-hidden grid grid-cols-1 md:grid-cols-12 transition-all duration-card-hover ease-card-hover hover:-translate-y-1 hover:border-primary">
+            <div class="md:col-span-5 min-h-56 bg-gradient-to-br from-primary-container to-surface-container p-gutter-lg flex flex-col justify-between border-b md:border-b-0 md:border-r border-outline-variant">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-primary">01 / AI + OPTIMIZATION</span>
+                <span class="font-mono text-mono-sm text-secondary">FEATURED</span>
+              </div>
+              <div class="my-4 p-gutter-md rounded bg-surface/80 border border-outline-variant flex items-end gap-gutter-sm h-28">
+                <div class="flex-1 bg-primary/40 rounded-t h-1/3"></div>
+                <div class="flex-1 bg-primary/60 rounded-t h-1/2"></div>
+                <div class="flex-1 bg-primary/50 rounded-t h-2/5"></div>
+                <div class="flex-1 bg-secondary/80 rounded-t h-4/5"></div>
+                <div class="flex-1 bg-primary/70 rounded-t h-2/3"></div>
+                <div class="flex-1 bg-tertiary rounded-t h-full"></div>
+              </div>
+              <span class="font-mono text-mono-sm text-on-surface-variant">Deterministic Ranking &amp; Budget Allocation</span>
+            </div>
+            <div class="md:col-span-7 p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-on-surface">MarketMind X</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                  AI-assisted marketing budget allocation and optimization system. Combines analytics, candidate ranking, deterministic request understanding and allocation explanations.
+                </p>
+              </div>
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap gap-gutter-sm">
+                  <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Python</span>
+                  <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Flask</span>
+                  <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Analytics</span>
+                  <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Optimization</span>
+                </div>
+                <a href="https://github.com/Shivani160207/MarketMind-X/tree/main/hackerrank-orchestrate-december26" target="_blank" rel="noreferrer" class="inline-flex items-center gap-gutter-xs font-mono text-mono-md text-primary hover:text-on-surface">
+                  <span>GitHub repository</span>
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_outward</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02 -->
+          <article data-category="data" class="project-card rounded-md bg-surface-container-low border border-outline-variant overflow-hidden flex flex-col h-full transition-all duration-card-hover ease-card-hover hover:-translate-y-1 hover:border-primary">
+            <div class="h-44 bg-gradient-to-br from-surface-container-high to-surface-container p-gutter-md flex flex-col justify-between border-b border-outline-variant">
+              <span class="font-mono text-mono-sm text-tertiary">02 / QUANTUM COMPUTING</span>
+              <div class="flex items-center justify-center gap-gutter-md">
+                <div class="w-16 h-16 rounded-full bg-gradient-to-br from-tertiary to-primary text-on-primary font-display text-headline-md grid place-items-center">Q</div>
+                <span class="font-mono text-mono-md text-tertiary tracking-widest">0 1 1 0 1</span>
+              </div>
+            </div>
+            <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-on-surface">Quantum Randomness Dashboard</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Quantum coin flip and random-bit generation using quantum circuits, with classical random output comparison and statistical analysis.
+                </p>
+              </div>
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap gap-gutter-sm">
+                  <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Python</span>
+                  <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Qiskit</span>
+                  <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Qiskit Aer</span>
+                  <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">NumPy</span>
+                </div>
+                <a href="https://github.com/Shivani160207/Quantum-Randomness-Dashboard" target="_blank" rel="noreferrer" class="inline-flex items-center gap-gutter-xs font-mono text-mono-md text-primary hover:text-on-surface">
+                  <span>GitHub repository</span>
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_outward</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03 -->
+          <article data-category="ai" class="project-card rounded-md bg-surface-container-low border border-outline-variant overflow-hidden flex flex-col h-full transition-all duration-card-hover ease-card-hover hover:-translate-y-1 hover:border-primary">
+            <div class="h-44 bg-gradient-to-br from-surface-container-high to-surface-container p-gutter-md flex flex-col justify-between border-b border-outline-variant">
+              <span class="font-mono text-mono-sm text-success">03 / COMPUTER VISION</span>
+              <div class="flex items-center justify-center">
+                <span class="material-symbols-outlined text-display-lg text-success" aria-hidden="true">eco</span>
+              </div>
+            </div>
+            <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-on-surface">Smart Pest Detection &amp; Treatment Recommendation</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Plant disease and pest identification project exploring image classification and treatment recommendations using a deep-learning model.
+                </p>
+              </div>
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap gap-gutter-sm">
+                  <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Python</span>
+                  <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">PyTorch</span>
+                  <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">ResNet-18</span>
+                  <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">PlantVillage</span>
+                </div>
+                <a href="https://github.com/Shivani160207/smart-pest-detection-system" target="_blank" rel="noreferrer" class="inline-flex items-center gap-gutter-xs font-mono text-mono-md text-primary hover:text-on-surface">
+                  <span>GitHub repository</span>
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_outward</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 04 -->
+          <article data-category="ai" class="project-card rounded-md bg-surface-container-low border border-outline-variant overflow-hidden flex flex-col h-full transition-all duration-card-hover ease-card-hover hover:-translate-y-1 hover:border-primary">
+            <div class="h-44 bg-gradient-to-br from-primary-container to-surface-container p-gutter-md flex flex-col justify-between border-b border-outline-variant">
+              <span class="font-mono text-mono-sm text-primary">04 / CLASSROOM ANALYTICS</span>
+              <div class="flex items-end justify-center gap-gutter-sm h-20">
+                <div class="w-4 bg-primary/50 rounded-t h-1/2"></div>
+                <div class="w-4 bg-primary rounded-t h-4/5"></div>
+                <div class="w-4 bg-secondary rounded-t h-3/5"></div>
+                <div class="w-4 bg-tertiary rounded-t h-full"></div>
+                <div class="w-4 bg-primary/70 rounded-t h-2/3"></div>
+              </div>
+            </div>
+            <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-on-surface">ClassPulse AI</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Classroom analytics prototype exploring face counts, emotion signals, confidence indicators and student wellbeing insights.
+                </p>
+              </div>
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap gap-gutter-sm">
+                  <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Python</span>
+                  <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Flask</span>
+                  <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Computer Vision</span>
+                </div>
+                <span class="font-mono text-mono-sm text-outline">Prototype build</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 05 -->
+          <article data-category="systems" class="project-card rounded-md bg-surface-container-low border border-outline-variant overflow-hidden flex flex-col h-full transition-all duration-card-hover ease-card-hover hover:-translate-y-1 hover:border-primary">
+            <div class="h-44 bg-gradient-to-br from-surface-container-high to-surface-container p-gutter-md flex flex-col justify-between border-b border-outline-variant">
+              <span class="font-mono text-mono-sm text-tertiary">05 / IOT + AUTOMATION</span>
+              <div class="flex items-center justify-center">
+                <span class="material-symbols-outlined text-display-lg text-tertiary" aria-hidden="true">shopping_cart_checkout</span>
+              </div>
+            </div>
+            <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-on-surface">Smart Trolley</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                  36-hour hackathon project built for Hacker-Ring 2.0 at RVITM: a smart shopping trolley integrating barcode scanning, load-cell weight measurement, a TFT display and automated billing using Pico W, ESP32-CAM and a Java server with Twilio WhatsApp integration.
+                </p>
+              </div>
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap gap-gutter-sm">
+                  <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Pico W microcontroller</span>
+                  <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">ESP32-CAM</span>
+                  <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Java</span>
+                  <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">IoT</span>
+                </div>
+                <a href="https://github.com/Shivani160207/smart-trolley-smart-retail-system" target="_blank" rel="noreferrer" class="inline-flex items-center gap-gutter-xs font-mono text-mono-md text-primary hover:text-on-surface">
+                  <span>GitHub repository</span>
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_outward</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 06 -->
+          <article data-category="systems" class="project-card rounded-md bg-surface-container-low border border-outline-variant overflow-hidden flex flex-col h-full transition-all duration-card-hover ease-card-hover hover:-translate-y-1 hover:border-primary">
+            <div class="h-44 bg-gradient-to-br from-primary-container to-surface-container p-gutter-md flex flex-col justify-between border-b border-outline-variant">
+              <span class="font-mono text-mono-sm text-secondary">06 / THEORY OF COMPUTATION</span>
+              <div class="flex items-center justify-center gap-gutter-sm font-mono text-title-lg text-secondary">
+                <span class="w-8 h-8 rounded-full border-2 border-secondary grid place-items-center text-mono-sm">q0</span>
+                <span>→</span>
+                <span class="w-8 h-8 rounded-full border-2 border-secondary grid place-items-center text-mono-sm">q1</span>
+                <span>→</span>
+                <span class="w-8 h-8 rounded-full border-2 border-tertiary bg-tertiary/20 grid place-items-center text-mono-sm text-tertiary">q2</span>
+              </div>
+            </div>
+            <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-on-surface">DFA Conveyor System</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Academic project applying deterministic finite automata concepts to model and explain a conveyor-system workflow.
+                </p>
+              </div>
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap gap-gutter-sm">
+                  <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Automata Theory</span>
+                  <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">DFA</span>
+                  <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Python</span>
+                </div>
+                <a href="https://github.com/Shivani160207/DFA_Conveyor_System" target="_blank" rel="noreferrer" class="inline-flex items-center gap-gutter-xs font-mono text-mono-md text-primary hover:text-on-surface">
+                  <span>GitHub repository</span>
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_outward</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 07 -->
+          <article data-category="data" class="project-card rounded-md bg-surface-container-low border border-outline-variant overflow-hidden flex flex-col h-full transition-all duration-card-hover ease-card-hover hover:-translate-y-1 hover:border-primary">
+            <div class="h-44 bg-gradient-to-br from-surface-container-high to-surface-container p-gutter-md flex flex-col justify-between border-b border-outline-variant">
+              <span class="font-mono text-mono-sm text-tertiary">07 / GRAPH ANALYTICS</span>
+              <div class="flex items-center justify-center">
+                <span class="material-symbols-outlined text-display-lg text-tertiary" aria-hidden="true">hub</span>
+              </div>
+            </div>
+            <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-on-surface">Student Activity Network</h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Graph analytics project modelling relationships and activity connections across a synthetic student network.
+                </p>
+              </div>
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap gap-gutter-sm">
+                  <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Neo4j</span>
+                  <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">Graph Analytics</span>
+                  <span class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-sm bg-surface-container border border-outline-variant text-on-surface-variant">CSV</span>
+                </div>
+                <a href="https://github.com/Shivani160207/Graph-Analysis-Micrproject-/tree/main/StudentActiviyNetwork" target="_blank" rel="noreferrer" class="inline-flex items-center gap-gutter-xs font-mono text-mono-md text-primary hover:text-on-surface">
+                  <span>GitHub repository</span>
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_outward</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 04 / Education & Journey -->
+      <section id="experience" class="max-w-6xl mx-auto px-page-margin py-16 border-t border-outline-variant">
+        <div class="flex flex-col gap-gutter-sm mb-10">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary uppercase">04 / EDUCATION &amp; JOURNEY</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+            Growing through <span class="text-outline">experience.</span>
+          </h2>
+        </div>
+
+        <div class="border-l border-outline-variant ml-2 pl-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="relative grid grid-cols-1 md:grid-cols-12 gap-gutter-sm md:gap-gutter-lg items-baseline">
+            <span class="absolute -left-8 top-1.5 w-3 h-3 rounded-full bg-success border-2 border-surface"></span>
+            <time class="md:col-span-3 font-mono text-mono-sm text-success">ONGOING</time>
+            <div class="md:col-span-9 flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-on-surface">B.Tech · Artificial Intelligence &amp; Data Science</h3>
+              <p class="font-body text-body-md text-on-surface-variant max-w-prose">
+                3rd-year undergraduate at Alliance University, expected to graduate in 2028. Building foundations through technical coursework and project-based learning.
+              </p>
+            </div>
+          </div>
+
+          <div class="relative grid grid-cols-1 md:grid-cols-12 gap-gutter-sm md:gap-gutter-lg items-baseline">
+            <span class="absolute -left-8 top-1.5 w-3 h-3 rounded-full bg-primary border-2 border-surface"></span>
+            <time class="md:col-span-3 font-mono text-mono-sm text-primary">DEC 2026</time>
+            <div class="md:col-span-9 flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-on-surface">HackerRank Orchestrate · MarketMind X</h3>
+              <p class="font-body text-body-md text-on-surface-variant max-w-prose">
+                Participated in a company-led hackathon, developed an AI-assisted marketing optimization solution and secured rank 2,241.
+              </p>
+            </div>
+          </div>
+
+          <div class="relative grid grid-cols-1 md:grid-cols-12 gap-gutter-sm md:gap-gutter-lg items-baseline">
+            <span class="absolute -left-8 top-1.5 w-3 h-3 rounded-full bg-primary border-2 border-surface"></span>
+            <time class="md:col-span-3 font-mono text-mono-sm text-primary">OCT 2026</time>
+            <div class="md:col-span-9 flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-on-surface">Hacker-Ring 2.0 · RVITM, Bengaluru</h3>
+              <p class="font-body text-body-md text-on-surface-variant max-w-prose">
+                Participated with the Smart Trolley project — an IoT-based shopping and automated billing prototype. The team was selected for the second round.
+              </p>
+            </div>
+          </div>
+
+          <div class="relative grid grid-cols-1 md:grid-cols-12 gap-gutter-sm md:gap-gutter-lg items-baseline">
+            <span class="absolute -left-8 top-1.5 w-3 h-3 rounded-full bg-primary border-2 border-surface"></span>
+            <time class="md:col-span-3 font-mono text-mono-sm text-primary">2026</time>
+            <div class="md:col-span-9 flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-on-surface">IBM Internship Project Selection</h3>
+              <p class="font-body text-body-md text-on-surface-variant max-w-prose">
+                Selected Project 2: Quantum Coin Flip / Random Bit Generator, developed as a dashboard-oriented quantum computing project.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05 / Achievements & Continuous Learning -->
+      <section id="achievements" class="max-w-6xl mx-auto px-page-margin py-16 border-t border-outline-variant">
+        <div class="flex flex-col gap-gutter-sm mb-10">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary uppercase">05 / ACHIEVEMENTS &amp; CONTINUOUS LEARNING</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+            Small steps. <span class="text-primary">Real progress.</span>
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
+          <!-- Featured Microsoft Credential Card -->
+          <article class="md:col-span-2 p-gutter-lg rounded-md bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <span class="inline-flex items-center gap-gutter-xs font-mono text-mono-sm text-success">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+                <span>MICROSOFT CERTIFICATION · ACTIVE</span>
+              </span>
+              <a href="https://learn.microsoft.com/api/credentials/share/en-in/SHIVANIBALLANI-8504/CCC92DB2EBAFF5E?sharingId=D4488556EB0CA0B" target="_blank" rel="noreferrer" class="inline-flex items-center gap-gutter-xs font-mono text-mono-sm text-success hover:text-on-surface">
+                <span>Verify Microsoft credential</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_outward</span>
+              </a>
+            </div>
+            <div>
+              <h3 class="font-title text-title-lg text-on-surface mb-1">Power BI Data Analyst Associate</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Microsoft Certified: Power BI Data Analyst Associate (PL-300).</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-gutter-md pt-gutter-md border-t border-outline-variant font-mono text-mono-sm text-on-surface-variant">
+              <div><span class="text-outline block">Earned</span><strong class="text-on-surface">16 August 2026</strong></div>
+              <div><span class="text-outline block">Expires</span><strong class="text-on-surface">17 August 2027</strong></div>
+              <div><span class="text-outline block">Credential ID</span><strong class="text-on-surface break-all">CCC92DB2EBAFF5E</strong></div>
+              <div><span class="text-outline block">Certification No.</span><strong class="text-on-surface">AC3841-53EUD5</strong></div>
+            </div>
+          </article>
+
+          <article class="p-gutter-lg rounded-md bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-sm h-full">
+            <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">trophy</span>
+            <span class="font-mono text-mono-sm text-primary">HACKATHON</span>
+            <h3 class="font-title text-title-md text-on-surface">HackerRank Orchestrate 2026</h3>
+            <p class="font-body text-body-md text-on-surface-variant">Rank: 2,241 · MarketMind X.</p>
+          </article>
+
+          <article class="p-gutter-lg rounded-md bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-sm h-full">
+            <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">rocket_launch</span>
+            <span class="font-mono text-mono-sm text-primary">NATIONAL HACKATHON</span>
+            <h3 class="font-title text-title-md text-on-surface">Hacker-Ring 2.0 · RVITM</h3>
+            <p class="font-body text-body-md text-on-surface-variant">36-hour hackathon · Smart Trolley project · Selected for the second round.</p>
+          </article>
+
+          <article class="p-gutter-lg rounded-md bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-sm h-full">
+            <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">science</span>
+            <span class="font-mono text-mono-sm text-primary">PROJECT SELECTION</span>
+            <h3 class="font-title text-title-md text-on-surface">IBM Internship</h3>
+            <p class="font-body text-body-md text-on-surface-variant">Selected Project 2 · Quantum Coin Flip / Random Bit Generator.</p>
+          </article>
+
+          <article class="p-gutter-lg rounded-md bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-sm h-full">
+            <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">workspace_premium</span>
+            <span class="font-mono text-mono-sm text-primary">MICROSOFT LEARNING</span>
+            <h3 class="font-title text-title-md text-on-surface">Microsoft Skill Fest</h3>
+            <p class="font-body text-body-md text-on-surface-variant">Earned a Microsoft Skill Fest learning badge.</p>
+          </article>
+        </div>
+
+        <p class="font-body text-body-md text-outline mt-gutter-md">
+          Certification: Microsoft Certified: Power BI Data Analyst Associate (PL-300). Credential details are displayed from the certificate provided; use Microsoft Learn to verify the credential.
+        </p>
+      </section>
+
+      <!-- 06 / Contact -->
+      <section id="contact" class="max-w-6xl mx-auto px-page-margin py-16 border-t border-outline-variant">
+        <div class="p-gutter-xl md:p-12 rounded-lg bg-gradient-to-br from-primary-container via-surface-container to-surface-container-low border border-outline-variant flex flex-col gap-gutter-lg">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary uppercase">06 / CONTACT</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+            Have an idea? <span class="text-primary">Let&#39;s connect.</span>
+          </h2>
+          <p class="font-body text-body-lg text-on-surface-variant max-w-prose">
+            I&#39;m interested in learning opportunities, internships, collaborative projects and conversations around technology.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <a href="mailto:shivaniballani16@gmail.com" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-primary text-on-primary font-label text-label-lg transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tertiary">
+              <span data-design-text-token="label-lg">Email me</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+            </a>
+            <button id="copy-email-btn" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-surface-container text-on-surface border border-outline-variant font-label text-label-lg transition-colors duration-state-change hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tertiary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+              <span id="copy-email-label">Copy email</span>
+            </button>
+            <a href="https://github.com/Shivani160207" target="_blank" rel="noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-lg transition-colors duration-state-change hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tertiary">
+              <span>GitHub</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+            </a>
+            <a href="https://www.linkedin.com/in/shivani-ballani-6b8a37318/" target="_blank" rel="noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-lg transition-colors duration-state-change hover:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tertiary">
+              <span>LinkedIn</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-outline-variant">
+      <div class="max-w-6xl mx-auto px-page-margin py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <a href="#home" class="inline-flex items-center gap-gutter-sm font-headline text-label-lg text-on-surface">
+          <span class="w-7 h-7 rounded bg-gradient-to-br from-primary to-secondary text-on-primary font-headline text-mono-sm grid place-items-center">SB</span>
+          <span>Shivani Ballani</span>
+        </a>
+        <span class="font-mono text-mono-sm text-outline">Learn · Build · Solve · Grow</span>
+        <a href="#home" class="inline-flex items-center gap-gutter-xs font-mono text-mono-sm text-on-surface-variant hover:text-on-surface">
+          <span>BACK TO TOP</span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_upward</span>
+        </a>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileNav = document.getElementById('mobile-nav');
+    const menuIcon = document.getElementById('menu-icon');
+
+    if (menuToggle && mobileNav && menuIcon) {
+      menuToggle.addEventListener('click', () => {
+        const isHidden = mobileNav.hasAttribute('hidden');
+        if (isHidden) {
+          mobileNav.removeAttribute('hidden');
+          menuToggle.setAttribute('aria-expanded', 'true');
+          menuToggle.setAttribute('aria-label', 'Close navigation menu');
+          menuIcon.textContent = 'close';
+        } else {
+          mobileNav.setAttribute('hidden', '');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Open navigation menu');
+          menuIcon.textContent = 'menu';
+        }
+      });
+
+      mobileNav.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileNav.setAttribute('hidden', '');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Open navigation menu');
+          menuIcon.textContent = 'menu';
+        });
+      });
+    }
+
+    // Project category filter
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+        filterButtons.forEach((b) => {
+          b.classList.remove('bg-primary', 'text-on-primary');
+          b.classList.add('bg-surface-container-low', 'text-on-surface-variant', 'border', 'border-outline-variant');
+        });
+        btn.classList.add('bg-primary', 'text-on-primary');
+        btn.classList.remove('bg-surface-container-low', 'text-on-surface-variant', 'border', 'border-outline-variant');
+
+        projectCards.forEach((card) => {
+          const cat = card.getAttribute('data-category');
+          if (filter === 'all' || cat === filter) {
+            card.removeAttribute('hidden');
+          } else {
+            card.setAttribute('hidden', '');
+          }
+        });
+      });
+    });
+
+    // Copy email action
+    const copyBtn = document.getElementById('copy-email-btn');
+    const copyLabel = document.getElementById('copy-email-label');
+    if (copyBtn && copyLabel) {
+      copyBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText('shivaniballani16@gmail.com');
+          copyLabel.textContent = 'Copied!';
+          setTimeout(() => { copyLabel.textContent = 'Copy email'; }, 2000);
+        } catch {
+          copyLabel.textContent = 'shivaniballani16@gmail.com';
+        }
+      });
+    }
+  </script>
+
+
+</body></html>
